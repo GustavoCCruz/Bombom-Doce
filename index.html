@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bombom Doce</title>
+    <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      text-align: center;
+      background: linear-gradient(270deg, #ffeef2, #ffd6e0, #fff0f5);
+      background-size: 600% 600%;
+      animation: gradientMove 15s ease infinite;
+    }
+    @keyframes gradientMove {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+    header {
+      padding: 20px;
+      font-size: 2em;
+      color: #d63384;
+      font-family: 'Dancing Script', cursive;
+    }
+    .whatsapp-btn {
+      background-color: #25D366;
+      color: white;
+      padding: 15px 25px;
+      border: none;
+      border-radius: 8px;
+      font-size: 1em;
+      cursor: pointer;
+      margin: 20px;
+      font-weight: bold;
+    }
+    .menu {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      padding: 20px;
+    }
+    .item {
+      background-color: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      width: 220px;
+      padding: 10px;
+    }
+    .item img {
+      width: 220px;
+      height: 220px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+    .item h3 {
+      color: #d63384;
+      font-family: 'Dancing Script', cursive;
+      margin: 10px 0 5px;
+    }
+    .item p {
+      font-weight: bold;
+      color: #555;
+      margin: 0;
+    }
+  </style>
+</head>
+<body>
+  <header>Bombom Doce</header>
+  <button class="whatsapp-btn" onclick="window.open('https://wa.me/5516982348382')">
+    💬 Pedir pelo WhatsApp
+  </button>
+
+  <div class="menu">
+    <div class="item">
+      <img src="Copilot_20260519_215405.png" alt="Cupcake Red Velvet">
+      <h3>Cupcake Red Velvet</h3>
+      <p>R$ 9,90</p>
+    </div>
+    <div class="item">
+      <img src="Copilot_20260519_215446.png" alt="Brownie Clássico">
+      <h3>Brownie Clássico</h3>
+      <p>R$ 12,00</p>
+    </div>
+    <div class="item">
+      <img src="Copilot_20260519_215513.png" alt="Cheesecake de Morango">
+      <h3>Cheesecake de Morango</h3>
+      <p>R$ 15,00</p>
+    </div>
+    <div class="item">
+      <img src="Copilot_20260519_215453.png" alt="Cookies Artesanais">
+      <h3>Cookies Artesanais</h3>
+      <p>R$ 8,00</p>
+    </div>
+  </div>
+</body>
+</html>
